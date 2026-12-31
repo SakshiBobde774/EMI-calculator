@@ -1,7 +1,9 @@
 Loan EMI Calculator
+
 A simple and responsive loan EMI calculator built with React and Vite. Enter the loan amount, annual interest rate, and tenure to calculate the monthly EMI, total interest, and total repayment amount.
 
 Features
+
 Loan amount, annual interest rate, and tenure inputs
 
 Custom input validation with clear inline error messages
@@ -73,19 +75,33 @@ bash
 npm run build
 Project Structure
 text
+
 emi-calculator/
+
 ├── public/
+
 ├── src/
+
 │   ├── App.jsx       # Form, validation, EMI logic, and result UI
+
 │   ├── App.css       # Calculator layout and styles
+
 │   ├── index.css     # Global styles
+
 │   └── main.jsx      # React entry point
+
 ├── .gitignore
+
 ├── index.html
+
 ├── package.json
+
 ├── README.md
+
 └── vite.config.js
+
 Example
+
 For a loan amount of ₹5,00,000 at 9.5% annual interest for 60 months:
 
 Monthly EMI: approximately ₹10,501
